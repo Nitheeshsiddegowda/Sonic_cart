@@ -12,5 +12,12 @@
     "password": "123456",
     "id": 1778232170162,
     "createdAt": "2026-05-08T09:22:50.162Z"
+  },
+  {
+    "name": "Nitheesh",
+    "email": "nitheeshsiddegowda543@gmail.com",
+    "password": "123456",
+    "id": 1778606473939,
+    "createdAt": "2026-05-12T17:21:13.939Z"
   }
 ]
